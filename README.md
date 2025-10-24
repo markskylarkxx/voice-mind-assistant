@@ -304,7 +304,7 @@ Contributions, issues, and feature requests are welcome!
 
 ## 📞 Support
 
-For support, email kenechukwumark@example.com or open an issue on GitHub.
+For support, email markskylarkxx@gmail.com or open an issue on GitHub.
 
 ---
 
