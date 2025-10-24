@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voice Mind Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🎙️ Voice Mind Assistant</h1>
+    <div class="accent-selector">
+      <label for="accent">Choose Accent:</label>
+      <select id="accent">
+        <option value="nigerian">🇳🇬 Nigerian</option>
+        <option value="british">🇬🇧 British</option>
+        <option value="american">🇺🇸 American</option>
+      </select>
+    </div>
+  </header>
+
+  <div id="chat-container"></div>
+
+  <div id="controls">
+    <button id="startBtn">🎤 Start Recording</button>
+    <button id="stopBtn" disabled>⏹ Stop</button>
+    <input type="text" id="textInput" placeholder="Type your message..." />
+    <button id="sendText">Send</button>
+  </div>
+
+  <div id="logs"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>
